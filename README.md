@@ -123,7 +123,7 @@ Install:
 ### 2. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
+git clone https://github.com/christophermanaligod94/olist-retention-warehouse.git
 cd olist-retention-warehouse
 ```
 
