@@ -1,6 +1,3 @@
-
-USE olist_dw;
-
 -- TEST 1: Duplicate order IDs
 -- Expected: zero rows
 SELECT

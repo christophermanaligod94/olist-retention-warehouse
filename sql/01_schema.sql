@@ -1,4 +1,3 @@
-USE olist_dw;
 
 CREATE TABLE dim_customer (
     customer_key INT AUTO_INCREMENT PRIMARY KEY,

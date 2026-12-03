@@ -1,6 +1,3 @@
-USE olist_dw;
-
-
 INSERT INTO fact_orders (
     order_id,
     customer_key,
@@ -123,10 +120,8 @@ LEFT JOIN payment_totals p
 LEFT JOIN review_totals r
     ON o.order_id = r.order_id;
 
--- =========================================
 -- 2. LOAD FACT_ORDER_ITEMS
--- Grain: one row per order item
--- =========================================
+
 
 INSERT INTO fact_order_items (
     order_id,

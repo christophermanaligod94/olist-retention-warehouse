@@ -1,4 +1,3 @@
-USE olist_dw;
 
 INSERT INTO dim_customer (
     customer_unique_id,
