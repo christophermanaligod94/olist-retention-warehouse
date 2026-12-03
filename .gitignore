@@ -1,0 +1,5 @@
+data/raw/
+*.csv
+*.db
+.env
+__pycache__/
